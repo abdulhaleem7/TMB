@@ -52,9 +52,9 @@ export default async function OverviewPage() {
         </p>
       )}
 
-      <dl className="mt-8 grid grid-cols-2 gap-px border border-sand bg-sand lg:grid-cols-4">
+      <dl className="mt-8 grid grid-cols-2 gap-px border border-ink/20 bg-ink/10 lg:grid-cols-4">
         {stats.map((stat) => (
-          <div key={stat.label} className="relative bg-white p-5 transition-colors hover:bg-ivory md:p-6">
+          <div key={stat.label} className="relative bg-white p-5 transition-colors hover:bg-sand md:p-6">
             <dt className="text-bark">
               <Link href={stat.href} className="after:absolute after:inset-0">
                 {stat.label}
@@ -69,10 +69,10 @@ export default async function OverviewPage() {
       {recent.length === 0 ? (
         <p className="mt-3 text-bark">No abayas yet. Add your first one to open the shop.</p>
       ) : (
-        <ul className="mt-4 border-t border-sand">
+        <ul className="mt-4 border-t border-ink/20">
           {recent.map((product) => (
-            <li key={product.id} className="relative flex items-center gap-4 border-b border-sand py-3 hover:bg-white">
-              <div className="relative h-16 w-12 shrink-0 bg-sand">
+            <li key={product.id} className="relative flex items-center gap-4 border-b border-ink/20 py-3 hover:bg-white">
+              <div className="relative h-16 w-12 shrink-0 bg-ink/10">
                 <Photo src={product.images[0]?.imageUrl} alt="" sizes="3rem" className="text-xs" />
               </div>
               <div className="min-w-0 flex-1">

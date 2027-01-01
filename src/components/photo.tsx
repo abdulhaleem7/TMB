@@ -10,7 +10,7 @@ type PhotoProps = Omit<ImageProps, "src" | "loader" | "alt"> & { src: string | n
 export function Photo({ src, alt, className, ...props }: PhotoProps) {
   if (!src) {
     return (
-      <div className="absolute inset-0 grid place-items-center bg-sand font-display text-2xl text-bark">
+      <div className="absolute inset-0 grid place-items-center bg-ink/10 font-display text-2xl text-bark">
         <span aria-hidden="true">TMB</span>
         <span className="sr-only">No photo yet for {alt}</span>
       </div>

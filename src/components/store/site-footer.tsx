@@ -6,13 +6,13 @@ import { generalInquiryMessage, whatsAppUrl } from "@/lib/whatsapp";
 
 export function SiteFooter({ settings }: { settings: Settings }) {
   const { brandName, whatsappNumber, contactEmail, instagramUrl } = settings;
-  const link = "inline-flex min-h-11 items-center gap-2 text-white/80 transition-colors hover:text-white";
+  const link = "inline-flex min-h-11 items-center gap-2 text-sand/80 transition-colors hover:text-sand";
   return (
-    <footer className="bg-ink text-white [&_:focus-visible]:outline-white">
+    <footer className="bg-ink text-sand [&_:focus-visible]:outline-sand">
       <div className="shell grid gap-10 py-14 md:grid-cols-[1fr_auto_auto] md:gap-24 md:py-20">
         <div>
           <Logo variant="light" alt={brandName} className="h-28 md:h-32" />
-          <p className="mt-5 text-white/70">Where modesty meets style.</p>
+          <p className="mt-5 text-sand/70">Where modesty meets style.</p>
         </div>
         <nav aria-label="Footer" className="grid content-start">
           <Link href="/shop" className={link}>Shop</Link>

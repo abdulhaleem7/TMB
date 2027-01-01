@@ -44,7 +44,7 @@ export default async function ProductPage({ params }: PageProps<"/abaya/[slug]">
           <div
             key={image.id}
             className={cn(
-              "relative aspect-3/4 shrink-0 snap-start bg-sand",
+              "relative aspect-3/4 shrink-0 snap-start bg-ink/10",
               several ? "w-[88%] sm:w-[60%] lg:w-auto" : "w-full lg:w-auto",
               // An odd remainder would leave a hole in the two-column layout.
               (index === 0 || (index === product.images.length - 1 && index % 2 === 1)) && "lg:col-span-2",
@@ -74,11 +74,11 @@ export default async function ProductPage({ params }: PageProps<"/abaya/[slug]">
             {purchasable ? (
               <span className="text-bark">Available</span>
             ) : (
-              <span className="bg-ink px-2.5 py-1 text-xs font-medium tracking-wide text-white">SOLD OUT</span>
+              <span className="bg-ink px-2.5 py-1 text-xs font-medium tracking-wide text-sand">SOLD OUT</span>
             )}
           </p>
 
-          <dl className="mt-7 grid grid-cols-[auto_1fr] gap-x-8 gap-y-3 border-y border-sand py-5">
+          <dl className="mt-7 grid grid-cols-[auto_1fr] gap-x-8 gap-y-3 border-y border-ink/20 py-5">
             <dt className="font-medium">Condition</dt>
             <dd>Thrift (pre-owned)</dd>
             <dt className="font-medium">Colour</dt>

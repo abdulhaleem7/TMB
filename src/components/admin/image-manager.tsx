@@ -62,7 +62,7 @@ export function ImageManager({
     onChange(next);
   };
 
-  const iconButton = "grid size-11 place-items-center hover:bg-sand disabled:text-taupe disabled:hover:bg-transparent";
+  const iconButton = "grid size-11 place-items-center hover:bg-sand disabled:text-ink/40 disabled:hover:bg-transparent";
 
   return (
     <section id="images" tabIndex={-1} className="outline-none" aria-labelledby="images-title">
@@ -74,8 +74,8 @@ export function ImageManager({
       </p>
       <ul className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 xl:grid-cols-4">
         {images.map((image, index) => (
-          <li key={image.key} className="border border-sand bg-white">
-            <div className="relative aspect-3/4 bg-sand">
+          <li key={image.key} className="border border-ink/20 bg-white">
+            <div className="relative aspect-3/4 bg-ink/10">
               <Photo src={image.url} alt={`Photo ${index + 1}`} sizes="16rem" unoptimized={image.url.startsWith("blob:")} />
               <button
                 type="button"

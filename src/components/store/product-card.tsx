@@ -19,7 +19,7 @@ export function ProductCard({
 
   return (
     <article className="group relative">
-      <div className="relative aspect-3/4 overflow-hidden bg-sand">
+      <div className="relative aspect-3/4 overflow-hidden bg-ink/10">
         <Photo
           src={main?.imageUrl}
           alt={product.name}
@@ -36,7 +36,7 @@ export function ProductCard({
           />
         )}
         {!purchasable && (
-          <p className="absolute top-3 left-3 bg-ink px-2.5 py-1.5 text-xs font-medium tracking-wide text-white">
+          <p className="absolute top-3 left-3 bg-ink px-2.5 py-1.5 text-xs font-medium tracking-wide text-sand">
             SOLD OUT
           </p>
         )}

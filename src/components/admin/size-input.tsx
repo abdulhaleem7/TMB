@@ -53,7 +53,7 @@ export function SizeInput({
       {sizes.length > 0 && (
         <ul className="mt-2 flex flex-wrap gap-2">
           {sizes.map((size) => (
-            <li key={size} className="flex items-center bg-sand pl-3.5">
+            <li key={size} className="flex items-center border border-ink/20 bg-white pl-3.5">
               {size}
               <button
                 type="button"

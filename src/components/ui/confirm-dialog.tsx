@@ -23,7 +23,7 @@ export function ConfirmDialog({
     <AlertDialog.Root open={open} onOpenChange={onOpenChange}>
       <AlertDialog.Portal>
         <AlertDialog.Overlay className="fixed inset-0 z-50 animate-fade-in bg-ink/45" />
-        <AlertDialog.Content className="fixed top-1/2 left-1/2 z-50 w-[min(28rem,calc(100vw-2rem))] -translate-1/2 animate-fade-in bg-ivory p-6 outline-none sm:p-8">
+        <AlertDialog.Content className="fixed top-1/2 left-1/2 z-50 w-[min(28rem,calc(100vw-2rem))] -translate-1/2 animate-fade-in bg-sand p-6 outline-none sm:p-8">
           <AlertDialog.Title className="font-display text-3xl">{title}</AlertDialog.Title>
           <AlertDialog.Description className="mt-3 text-bark">{description}</AlertDialog.Description>
           <div className="mt-7 flex flex-wrap justify-end gap-3">

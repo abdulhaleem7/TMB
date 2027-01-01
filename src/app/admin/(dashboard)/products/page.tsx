@@ -87,14 +87,14 @@ export default async function ProductsPage({ searchParams }: PageProps<"/admin/p
       </div>
 
       {products.length === 0 ? (
-        <div className="mt-6 border-y border-sand py-14 text-center">
+        <div className="mt-6 border-y border-ink/20 py-14 text-center">
           <p className="text-lg">{q || view !== "all" ? "No abayas here." : "No abayas yet."}</p>
           <p className="mt-1 text-bark">
             {q || view !== "all" ? "Try another view or search." : "Add your first one to open the shop."}
           </p>
         </div>
       ) : (
-        <ul className="mt-6 border-t border-sand">
+        <ul className="mt-6 border-t border-ink/20">
           {products.map((product) => (
             <ProductRow
               key={product.id}

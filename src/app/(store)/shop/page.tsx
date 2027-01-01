@@ -31,7 +31,7 @@ export default async function ShopPage({ searchParams }: PageProps<"/shop">) {
             ))}
           </div>
         ) : (
-          <div className="border-y border-sand py-16 text-center">
+          <div className="border-y border-ink/20 py-16 text-center">
             <h2 className="font-display text-3xl">
               {filtered ? "No abayas match those choices" : "The collection is on its way"}
             </h2>

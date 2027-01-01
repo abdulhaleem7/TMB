@@ -54,12 +54,12 @@ export default async function AboutPage() {
           </Button>
         </div>
         {photo && (
-          <div className="relative aspect-3/4 bg-sand lg:sticky lg:top-28 lg:self-start">
+          <div className="relative aspect-3/4 bg-ink/10 lg:sticky lg:top-28 lg:self-start">
             <Photo src={photo.images[0].imageUrl} alt={photo.name} sizes="(min-width: 1024px) 40vw, 100vw" loading="eager" />
           </div>
         )}
       </div>
-      <section className="bg-sand" aria-labelledby="ordering">
+      <section className="border-t border-ink/20" aria-labelledby="ordering">
         <div className="shell py-16 md:py-24">
           <h2 id="ordering" className="font-display text-4xl md:text-6xl">
             How ordering works

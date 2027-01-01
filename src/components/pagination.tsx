@@ -19,11 +19,11 @@ export function Pagination({
   if (pageCount <= 1) return null;
   const arrow = (target: number, label: string, icon: React.ReactNode) =>
     target >= 1 && target <= pageCount ? (
-      <Link href={href(target)} aria-label={label} className={cn(box, "border-taupe/60 hover:border-ink")}>
+      <Link href={href(target)} aria-label={label} className={cn(box, "border-ink/40 hover:border-ink")}>
         {icon}
       </Link>
     ) : (
-      <span aria-hidden="true" className={cn(box, "border-sand text-taupe")}>
+      <span aria-hidden="true" className={cn(box, "border-ink/20 text-ink/40")}>
         {icon}
       </span>
     );
@@ -48,7 +48,7 @@ export function Pagination({
                 aria-current={target === page ? "page" : undefined}
                 className={cn(
                   box,
-                  target === page ? "border-ink bg-ink text-white" : "border-transparent hover:border-ink",
+                  target === page ? "border-ink bg-ink text-sand" : "border-transparent hover:border-ink",
                 )}
               >
                 {target}

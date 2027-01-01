@@ -14,7 +14,7 @@ const dmSans = DM_Sans({ subsets: ["latin", "latin-ext"], variable: "--font-dm-s
 
 export const metadata: Metadata = { metadataBase: new URL(siteUrl()) };
 
-export const viewport: Viewport = { themeColor: "#fbf6f2" };
+export const viewport: Viewport = { themeColor: "#e7d3c4" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

@@ -41,9 +41,9 @@ export function ProductRow({ product }: { product: ProductRowData }) {
   const soldOut = product.status === "SOLD_OUT";
 
   return (
-    <li className={cn("border-b border-sand py-4 transition-opacity", pending && "opacity-50")} aria-busy={pending}>
+    <li className={cn("border-b border-ink/20 py-4 transition-opacity", pending && "opacity-50")} aria-busy={pending}>
       <div className="grid grid-cols-[4rem_1fr] gap-x-4 gap-y-3 lg:grid-cols-[4rem_1fr_auto] lg:items-center">
-        <div className="relative aspect-3/4 bg-sand">
+        <div className="relative aspect-3/4 bg-ink/10">
           <Photo src={product.imageUrl} alt="" sizes="4rem" className={cn(product.isHidden && "opacity-50")} />
         </div>
         <div className="min-w-0">

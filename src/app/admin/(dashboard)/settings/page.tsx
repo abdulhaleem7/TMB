@@ -22,7 +22,7 @@ export default async function SettingsPage() {
           showSoldOut: settings.showSoldOut,
         }}
       />
-      <section className="mt-14 border-t border-sand pt-10" aria-labelledby="password-title">
+      <section className="mt-14 border-t border-ink/20 pt-10" aria-labelledby="password-title">
         <h2 id="password-title" className="text-xl font-medium">
           Change password
         </h2>

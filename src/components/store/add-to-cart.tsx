@@ -23,7 +23,7 @@ export function AddToCart({ product, soldOut }: { product: CartItem; soldOut: bo
         </Button>
       )}
       <div aria-live="polite">
-        {inCart && !soldOut && <p className="mt-3 bg-sand px-4 py-3">This abaya is in your cart.</p>}
+        {inCart && !soldOut && <p className="mt-3 bg-white px-4 py-3">This abaya is in your cart.</p>}
         {full && !inCart && (
           <p className="mt-3 text-alert">Your cart holds up to {MAX_CART_LINES} abayas. Send this order first.</p>
         )}

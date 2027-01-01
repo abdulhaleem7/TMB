@@ -77,7 +77,7 @@ export function ShopControls({
               <div className="flex-1 overflow-y-auto px-5 py-6">
                 <FilterFields idPrefix="sheet" filters={filters} options={options} update={update} />
               </div>
-              <div className="flex gap-3 border-t border-sand p-4">
+              <div className="flex gap-3 border-t border-ink/20 p-4">
                 <Button variant="quiet" onClick={clear} disabled={active === 0} className="px-5">
                   Clear
                 </Button>
@@ -188,7 +188,7 @@ function FilterFields({
             {options.sizes.map((size) => (
               <label
                 key={size}
-                className="grid h-11 min-w-12 place-items-center border border-taupe/60 px-3 transition-colors hover:border-ink has-checked:border-ink has-checked:bg-ink has-checked:text-white has-focus-visible:outline-2 has-focus-visible:outline-offset-2"
+                className="grid h-11 min-w-12 place-items-center border border-ink/40 px-3 transition-colors hover:border-ink has-checked:border-ink has-checked:bg-ink has-checked:text-sand has-focus-visible:outline-2 has-focus-visible:outline-offset-2"
               >
                 <input
                   type="checkbox"

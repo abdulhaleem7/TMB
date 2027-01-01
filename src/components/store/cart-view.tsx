@@ -73,7 +73,7 @@ export function CartView({ secondLine }: { secondLine: string | null }) {
   };
 
   if (!ready) {
-    return <div className="mt-12 h-64 animate-pulse bg-sand" role="status" aria-label="Loading your cart" />;
+    return <div className="mt-12 h-64 animate-pulse bg-ink/10" role="status" aria-label="Loading your cart" />;
   }
 
   if (items.length === 0) {
@@ -91,12 +91,12 @@ export function CartView({ secondLine }: { secondLine: string | null }) {
 
   return (
     <div className="mt-8 grid gap-12 md:mt-12 lg:grid-cols-[1fr_22rem] lg:gap-20">
-      <ul className="border-t border-sand">
+      <ul className="border-t border-ink/20">
         {items.map((item) => {
           const problem = problems[item.productId];
           return (
-            <li key={item.productId} className="grid grid-cols-[6rem_1fr] gap-4 border-b border-sand py-5 sm:grid-cols-[8rem_1fr] sm:gap-6">
-              <div className="relative aspect-3/4 bg-sand">
+            <li key={item.productId} className="grid grid-cols-[6rem_1fr] gap-4 border-b border-ink/20 py-5 sm:grid-cols-[8rem_1fr] sm:gap-6">
+              <div className="relative aspect-3/4 bg-ink/10">
                 <Photo src={item.imageUrl} alt={item.name} sizes="8rem" className={problem === "unavailable" ? "opacity-50" : undefined} />
               </div>
               <div className="flex min-w-0 flex-col">
@@ -133,7 +133,7 @@ export function CartView({ secondLine }: { secondLine: string | null }) {
         })}
       </ul>
 
-      <section aria-label="Order" className="h-fit bg-sand p-6 lg:sticky lg:top-28">
+      <section aria-label="Order" className="h-fit bg-white p-6 lg:sticky lg:top-28">
         <p className="flex items-baseline justify-between">
           <span className="font-medium">Total</span>
           <span className="text-2xl font-medium tabular-nums">{formatNaira(total)}</span>

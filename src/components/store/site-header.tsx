@@ -19,7 +19,7 @@ export function SiteHeader({ brandName }: { brandName: string }) {
   const { count } = useCart();
 
   return (
-    <header className="sticky top-0 z-30 border-b border-sand bg-ivory">
+    <header className="sticky top-0 z-30 border-b border-ink/20 bg-sand">
       <div className="shell grid h-16 grid-cols-[1fr_auto_1fr] items-center md:h-20">
         <nav aria-label="Main" className="hidden gap-8 md:flex">
           {LINKS.map((link) => {
@@ -49,7 +49,7 @@ export function SiteHeader({ brandName }: { brandName: string }) {
               <nav aria-label="Main" className="grid px-5 py-4">
                 {[{ href: "/", label: "Home" }, ...LINKS].map((link) => (
                   <SheetClose asChild key={link.href}>
-                    <Link href={link.href} className="border-b border-sand py-4 font-display text-3xl">
+                    <Link href={link.href} className="border-b border-ink/20 py-4 font-display text-3xl">
                       {link.label}
                     </Link>
                   </SheetClose>
@@ -75,7 +75,7 @@ export function SiteHeader({ brandName }: { brandName: string }) {
           <span className="relative">
             <ShoppingBag className="size-6" strokeWidth={1.5} />
             {count > 0 && (
-              <span className="absolute -top-1.5 -right-2 grid h-5 min-w-5 place-items-center rounded-full bg-ink px-1 text-xs font-medium text-white tabular-nums">
+              <span className="absolute -top-1.5 -right-2 grid h-5 min-w-5 place-items-center rounded-full bg-ink px-1 text-xs font-medium text-sand tabular-nums">
                 {count}
               </span>
             )}

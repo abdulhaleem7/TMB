@@ -214,7 +214,7 @@ export function ProductForm({ product, uploadsEnabled }: { product: EditableProd
       </fieldset>
 
       <div className="h-fit lg:sticky lg:top-28">
-        <fieldset disabled={saving} className="grid gap-1 border border-sand bg-white p-5">
+        <fieldset disabled={saving} className="grid gap-1 border border-ink/20 bg-white p-5">
           <legend className="sr-only">On the site</legend>
           <Toggle label="Sold out" hint="Customers still see it but cannot order it." checked={soldOut} onChange={edit(setSoldOut)} />
           <Toggle label="Hidden" hint="Takes it off the site until you restore it." checked={hidden} onChange={edit(setHidden)} />
