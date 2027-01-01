@@ -13,9 +13,8 @@
     "postinstall": "prisma generate",
     "db:migrate": "tsx scripts/migrate.ts",
     "db:new-migration": "prisma migrate dev --name",
-    "db:demo": "tsx scripts/seed-demo.ts",
     "admin:create": "tsx scripts/create-admin.ts",
-    "setup": "npm run db:migrate && npm run admin:create && npm run db:demo"
+    "setup": "npm run db:migrate && npm run admin:create"
   },
   "dependencies": {
     "@libsql/client": "^0.17.0",

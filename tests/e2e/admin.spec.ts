@@ -6,6 +6,7 @@ test.use({ storageState: ADMIN_STATE });
 test.beforeEach(({ context }) => stubImages(context));
 
 test("create, edit and delete an abaya with photos", async ({ page, browser }) => {
+  test.slow(); // The longest journey here; the default limit is tight when every worker is busy.
   const name = uniqueName("Emerald");
   await page.goto("/admin/products/new");
   await page.getByRole("button", { name: "Add abaya" }).click();

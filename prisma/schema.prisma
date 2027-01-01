@@ -70,7 +70,7 @@ model ProductImage {
   productId          Int
   product            Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
   imageUrl           String
-  /// Null only for the bundled demo photos, which do not live in Cloudinary.
+  /// Null for an image that does not live in Cloudinary.
   cloudinaryPublicId String?  @unique
   isPrimary          Boolean  @default(false)
   sortOrder          Int      @default(0)

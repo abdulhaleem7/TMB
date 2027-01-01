@@ -1,7 +1,7 @@
 import { expect, type Browser, type BrowserContext, type Page } from "@playwright/test";
 import { ADMIN_STATE, FAKE_CLOUDINARY } from "./env";
 
-export const PHOTOS = ["velvet-1", "navy-open-1", "stone-open-1"].map((name) => `public/demo/${name}.jpg`);
+export const PHOTOS = ["src/app/(store)/opengraph-image.jpg", "public/brand/logo.png", "public/brand/signature.png"];
 
 let counter = 0;
 export const uniqueName = (base: string) => `${base} ${process.pid}${Date.now().toString(36)}${counter++}`;

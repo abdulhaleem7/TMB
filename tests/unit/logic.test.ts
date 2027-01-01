@@ -79,7 +79,7 @@ describe("formatting", () => {
       transformImage("https://res.cloudinary.com/x/image/upload/v1/a", "w_100"),
       "https://res.cloudinary.com/x/image/upload/w_100/v1/a",
     );
-    assert.equal(transformImage("/demo/a.jpg", "w_100"), "/demo/a.jpg");
+    assert.equal(transformImage("/brand/a.png", "w_100"), "/brand/a.png");
   });
 });
 

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Logo } from "@/components/logo";
 import { Photo } from "@/components/photo";
 import { OrderSteps } from "@/components/store/order-steps";
 import { ProductCard } from "@/components/store/product-card";
@@ -33,13 +34,20 @@ export default async function HomePage() {
           </div>
         </div>
         <div className="relative order-1 h-[52svh] min-h-80 bg-sand lg:order-2 lg:h-auto">
-          <Photo
-            src={hero?.images[0]?.imageUrl}
-            alt={hero ? hero.name : "our collection"}
-            sizes="(min-width: 1024px) 58vw, 100vw"
-            loading="eager"
-            fetchPriority="high"
-          />
+          {!hero && (
+            <div className="absolute inset-0 grid place-items-center">
+              <Logo variant="full" alt="" className="h-40 lg:h-72" />
+            </div>
+          )}
+          {hero && (
+            <Photo
+              src={hero.images[0].imageUrl}
+              alt={hero.name}
+              sizes="(min-width: 1024px) 58vw, 100vw"
+              loading="eager"
+              fetchPriority="high"
+            />
+          )}
           {hero && (
             <Link
               href={`/abaya/${hero.slug}`}
