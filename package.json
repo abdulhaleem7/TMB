@@ -1,0 +1,52 @@
+{
+  "name": "tmb",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "prisma generate && next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test \"tests/unit/*.test.ts\"",
+    "test:e2e": "playwright test",
+    "postinstall": "prisma generate",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "db:new-migration": "prisma migrate dev --name",
+    "db:demo": "tsx scripts/seed-demo.ts",
+    "admin:create": "tsx scripts/create-admin.ts",
+    "setup": "npm run db:migrate && npm run admin:create && npm run db:demo"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.17.0",
+    "@prisma/adapter-libsql": "7.10.1",
+    "@prisma/client": "7.10.1",
+    "class-variance-authority": "^0.7",
+    "clsx": "^2",
+    "dotenv": "^17",
+    "lucide-react": "latest",
+    "next": "16.5.3",
+    "radix-ui": "^1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1",
+    "tailwind-merge": "^3",
+    "zod": "^4"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.1",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "prisma": "7.10.1",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}
